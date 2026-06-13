@@ -271,6 +271,23 @@ export const SITE_CONTENT_DEFAULTS_EN: Record<string, string> = {
   // Coordinates (shared, no translation needed for proper nouns)
   "coord.adresse.ligne2.en": "Fossambault-sur-le-Lac, QC G3N 3C4",
 
+  // Navigation
+  "nav.menu.en": "Menu",
+  "nav.link.home.en": "Home",
+  "nav.link.profile.en": "Profile",
+  "nav.link.services.en": "Services",
+  "nav.link.calculator.en": "Calculator",
+  "nav.link.faq.en": "FAQ",
+  "nav.link.application.en": "Online Application",
+  "nav.link.contact.en": "Contact Us",
+  "nav.service.particuliers.en": "Services for Individuals",
+  "nav.service.temporaire.en": "Bridge Financing",
+  "nav.service.consolidation.en": "Debt Consolidation",
+  "nav.service.credit.en": "2nd Chance Credit",
+  "nav.service.entreprises.en": "Services for Businesses",
+  "nav.service.faillite.en": "Avoid Bankruptcy",
+  "nav.cta.en": "Apply Now",
+
   // Forms
   "forms.submit.server_error.en":
     "The server encountered an error. Please try again later or call us at {phone}.",
@@ -496,6 +513,7 @@ export const SITE_CONTENT_DEFAULTS_EN: Record<string, string> = {
   "city.trust.1.en": "Approval in 48h",
   "city.trust.2.en": "Full Confidentiality",
   "city.trust.3.en": "Since 1998",
+  "city.trust.4_template.en": "{phone}",
   "city.services.titre_template.en": "Our Financing Services in {city}",
   "city.services.card_desc_template.en":
     "Available to residents of {city} and the surrounding area.",
@@ -541,6 +559,26 @@ export const SITE_CONTENT_DEFAULTS_EN: Record<string, string> = {
   // Legal
   "legal.hero.titre.en": "Legal Notice",
   "legal.hero.soustitre.en": "Legal and Regulatory Information",
+  "legal.editor.title.en": "Site Publisher",
+  "legal.editor.company_label.en": "Company Name",
+  "legal.editor.company_value.en": "Solutions Financement Fortier Inc.",
+  "legal.editor.legal_form_label.en": "Legal Form",
+  "legal.editor.legal_form_value.en": "Corporation (Canada)",
+  "legal.editor.publisher_label.en": "Director and Publication Manager",
+  "legal.editor.publisher_value.en": "Honoré Fortier",
+  "legal.editor.address_label.en": "Address",
+  "legal.editor.address_value.en": "Canada",
+  "legal.editor.phone_label.en": "Phone",
+  "legal.editor.email_label.en": "Email",
+  "legal.editor.website_label.en": "Website",
+  "legal.editor.website_value.en": "www.solutionsfortier.com",
+  "legal.hosting.title.en": "Hosting",
+  "legal.hosting.provider_label.en": "Host",
+  "legal.hosting.provider_value.en": "Vercel Inc.",
+  "legal.hosting.address_label.en": "Address",
+  "legal.hosting.address_value.en": "340 S Lemon Ave #4133, Walnut, CA 91789, United States",
+  "legal.hosting.website_label.en": "Website",
+  "legal.hosting.website_value.en": "vercel.com",
   "legal.ip.title.en": "Intellectual Property",
   "legal.ip.body.en":
     "All content on this site (text, images, graphics, logos, icons, structure) is the exclusive property of Solutions Financement Fortier Inc. or its partners. Any reproduction, distribution, modification, adaptation, retransmission or publication of these elements is strictly prohibited without the prior written consent of Solutions Financement Fortier Inc.",
